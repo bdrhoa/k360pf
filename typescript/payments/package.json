@@ -11,8 +11,8 @@
     "dev": "nodemon",
     "start": "ts-node -r tsconfig-paths/register api/src/index.ts",
     "build": "tsc -b api webhook",
-    "dev:api": "ts-node-dev --respawn api/src/index.ts",
-    "dev:webhook": "ts-node-dev --respawn webhook/src/index.ts",
+    "dev:api": "nodemon --watch api --ext ts --exec ts-node api/server.ts",
+    "dev:webhook": "npm run dev:api",
     "test": "echo \"Error: no test specified\" && exit 1"
   },
   "author": "Kount",
@@ -28,7 +28,6 @@
     "@types/express": "^5.0.0",
     "nodemon": "^3.0.0",
     "ts-node": "^10.0.0",
-    "ts-node-dev": "^2.0.0",
     "typescript": "^5.0.0"
   },
   "_moduleDirectories": [
