@@ -19,7 +19,7 @@
   "license": "ISC",
   "dependencies": {
     "@kount/k360-jwt-auth": "file:../jwt_auth",
-    "axios": "^1.16.1",
+    "axios": "^1.23.0",
     "axios-retry": "^4.5.0",
     "express": "^5.2.1",
     "qs": "^6.16.0"
